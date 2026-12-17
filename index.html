@@ -677,11 +677,11 @@ input, select, button, textarea { font-family: inherit; }
     <div class="snap-bar">
       <span class="snap-label" data-i18n="period">Période</span>
       <select id="snapshot-select">
-        <option value="current" data-i18n="snap_current">Current (Décembre 2026)</option>
+        <option value="current" data-i18n="snap_current">Current (live)</option>
         <option value="may2025" data-i18n="snap_2425">Season 2024/2025</option>
         <option value="may2024" data-i18n="snap_2324">Season 2023/2024</option>
       </select>
-      <span class="snap-help" id="snap-help">Vue actuelle : situation au mois de décembre 2026 (rentrée de la saison 2026-27).</span>
+      <span class="snap-help" id="snap-help">Vue actuelle : classements en direct (saison 2026-27).</span>
     </div>
 
     <div class="stats" id="stats"></div>
@@ -873,7 +873,7 @@ const T = {
     tab_us: 'Joueurs aux US',
     tab_incoming: 'Engagés 2027 - 2028',
     period: 'Période',
-    snap_current: 'Current (Décembre 2026)',
+    snap_current: 'Current (live)',
     snap_2425: 'Season 2024/2025',
     snap_2324: 'Season 2023/2024',
     class: 'Année :',
@@ -944,7 +944,7 @@ const T = {
     tab_us: 'Players in US',
     tab_incoming: 'Committed 2027 - 2028',
     period: 'Period',
-    snap_current: 'Current (Décembre 2026)',
+    snap_current: 'Current (live)',
     snap_2425: 'Season 2024/2025',
     snap_2324: 'Season 2023/2024',
     class: 'Class:',
@@ -2819,7 +2819,7 @@ const PLAYERS = [
 
 // ================== SNAPSHOTS ==================
 const SNAPSHOTS = {
-  current: { label: "Current (Décembre 2026)", date: {y:2026, m:12}, help_fr: "Vue actuelle : rentrée de la saison 2026-27 (Fall 2026 démarré).", help_en: "Current view: start of the 2026-27 season (Fall 2026 underway)." },
+  current: { label: "Current (live)", date: {y:2026, m:12}, help_fr: "Vue actuelle : rentrée de la saison 2026-27 (Fall 2026 démarré).", help_en: "Current view: start of the 2026-27 season (Fall 2026 underway)." },
   may2025: { label: "Season 2024/2025", date: {y:2025, m:5}, help_fr: "Vue rétroactive : fin de la saison 2024/2025. Class 2024 = Freshman, Class 2025 = Incoming.", help_en: "Retrospective view: end of 2024/2025 season. Class 2024 = Freshman, Class 2025 = Incoming." },
   may2024: { label: "Season 2023/2024", date: {y:2024, m:5}, help_fr: "Vue rétroactive : fin de la saison 2023/2024. Class 2023 = Freshman, Class 2024+ = Incoming.", help_en: "Retrospective view: end of 2023/2024 season. Class 2023 = Freshman, Class 2024+ = Incoming." }
 };
