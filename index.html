@@ -2828,9 +2828,10 @@ function currentAcademicYear(d) {
   return (d.getMonth() + 1) >= 8 ? d.getFullYear() : d.getFullYear() - 1;
 }
 const CUR_AY = currentAcademicYear();
+const NOW_YM = (function(){ const d = new Date(); return {y: d.getFullYear(), m: d.getMonth() + 1}; })();
 const CUR_SEASON = CUR_AY + "-" + String(CUR_AY + 1).slice(-2);
 const SNAPSHOTS = {
-  current: { label: "Current (live)", date: {y:CUR_AY, m:12}, help_fr: "Vue actuelle : rentrée de la saison " + CUR_SEASON + " (Fall " + CUR_AY + " démarré).", help_en: "Current view: start of the " + CUR_SEASON + " season (Fall " + CUR_AY + " underway)." },
+  current: { label: "Current (live)", date: {y:CUR_AY, m:12, now: NOW_YM}, help_fr: "Vue actuelle : rentrée de la saison " + CUR_SEASON + " (Fall " + CUR_AY + " démarré).", help_en: "Current view: start of the " + CUR_SEASON + " season (Fall " + CUR_AY + " underway)." },
   may2025: { label: "Season 2024/2025", date: {y:2025, m:5}, help_fr: "Vue rétroactive : fin de la saison 2024/2025. Class 2024 = Freshman, Class 2025 = Incoming.", help_en: "Retrospective view: end of 2024/2025 season. Class 2024 = Freshman, Class 2025 = Incoming." },
   may2024: { label: "Season 2023/2024", date: {y:2024, m:5}, help_fr: "Vue rétroactive : fin de la saison 2023/2024. Class 2023 = Freshman, Class 2024+ = Incoming.", help_en: "Retrospective view: end of 2023/2024 season. Class 2023 = Freshman, Class 2024+ = Incoming." }
 };
@@ -2861,6 +2862,18 @@ function commitDateToDate(s) {
 // Returns months from a to b (positive = b is after a)
 function monthsBetween(a, b) {
   return (b.y - a.y) * 12 + (b.m - a.m);
+}
+
+// Mois écoulés depuis l'arrivée, vus depuis un snapshot (18/12/2026).
+// La vue « Current » est ancrée en décembre de l'année académique ({AY, 12}) et porte aussi la
+// date réelle (`now`). Une arrivée « Spring <AY+1> » (janvier) tombe après l'ancrage : sans ce
+// correctif elle restait « Incoming » jusqu'en août. Dès que son semestre a commencé (date réelle
+// >= janvier), elle compte comme arrivée, avec sa classe de départ (0 an écoulé). Les snapshots
+// historiques n'ont pas de `now` : comportement inchangé.
+function monthsSinceStart(startDate, snapDate) {
+  const ms = monthsBetween(startDate, snapDate);
+  if (ms < 0 && snapDate.now && monthsBetween(startDate, snapDate.now) >= 0) return 0;
+  return ms;
 }
 
 // V49 helpers — commit date + college year
@@ -2909,7 +2922,7 @@ const START_YEAR_OFFSET = {Freshman: 0, Sophomore: 1, Junior: 2, Senior: 3, "5th
 function getClassAtSnap(p, snapDate) {
   const startDate = signingToDate(p.signing);
   const startOffset = START_YEAR_OFFSET[p.start_year || "Freshman"];
-  const monthsSince = monthsBetween(startDate, snapDate);
+  const monthsSince = monthsSinceStart(startDate, snapDate);
   if (monthsSince < 0) return "Incoming";
   const yearsInCollege = Math.floor(monthsSince / 12) + startOffset;
   if (yearsInCollege === 0) return "Freshman";
@@ -2923,7 +2936,7 @@ function getClassAtSnap(p, snapDate) {
 function getScoreAtSnap(p, snapDate, snapKey) {
   const startDate = signingToDate(p.signing);
   const startOffset = START_YEAR_OFFSET[p.start_year || "Freshman"];
-  const monthsSince = monthsBetween(startDate, snapDate);
+  const monthsSince = monthsSinceStart(startDate, snapDate);
   if (monthsSince < 0) return null;
   const yearsInCollege = Math.floor(monthsSince / 12) + startOffset;
   // Pour le current snap, prefer Scoreboard live data si dispo
@@ -2976,7 +2989,7 @@ function getActiveEntries(snapDate) {
     let active = null;
     for (const e of entries) {
       // First entry where signing <= snap = most recent active entry at this snap
-      if (monthsBetween(e._sigDate, snapDate) >= 0) { active = e; break; }
+      if (monthsSinceStart(e._sigDate, snapDate) >= 0) { active = e; break; }
     }
     // No entry yet active at this snap → take the earliest (their first/upcoming signing)
     if (!active) active = entries[entries.length - 1];
