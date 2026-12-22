@@ -1,0 +1,18 @@
+# .github/CODEOWNERS — une modif de ces fichiers (ceux qui décident de la
+# sécurité et de ce qui "passe") exige une revue du propriétaire.
+# Propriétaire : @ClaudeUSAP (compte GitHub de Nico, seul collaborateur des repos USAP).
+# ⚠️ N'a d'effet QUE si la branche main est protégée avec "require review from Code Owners"
+#    → activé au pas #4 (PR + branch protection). À poser dès maintenant, il mordra à ce moment-là.
+
+# Garde-fous anti-malware et config Claude Code
+/.github/                  @ClaudeUSAP
+/.claude/                  @ClaudeUSAP
+/scripts/malware-scan.sh   @ClaudeUSAP
+
+# Dépendances = vecteur d'entrée malware (incident 08/2026)
+/package.json              @ClaudeUSAP
+/package-lock.json         @ClaudeUSAP
+/.npmrc                    @ClaudeUSAP
+
+# (ajouter ici, repo par repo, les fichiers de sécurité propres :
+#  ex. usap-scout → les fichiers qui lisent athletes_safe / gèrent l'accès coach)
