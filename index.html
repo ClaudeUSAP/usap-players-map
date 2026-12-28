@@ -377,6 +377,10 @@ body {
 .tbl tr:hover td { background: var(--usap-orange-soft); }
 .incoming-card.clickable:hover { cursor: pointer; }
 .tbl tr:last-child td { border-bottom: none; }
+/* V78 — colonne Joueur figée : sur téléphone on glisse vers les rankings en gardant le nom visible */
+.tbl th:first-child, .tbl td:first-child { position: sticky; left: 0; box-shadow: 1px 0 0 var(--usap-line), 4px 0 6px -4px rgba(20,47,136,.25); }
+.tbl td:first-child { z-index: 2; background: #fff; }
+.tbl th:first-child { z-index: 3; }
 
 .gender-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; vertical-align: middle; margin-right: 6px; }
 .div-badge { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 3px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; white-space: nowrap; }
@@ -637,6 +641,7 @@ input, select, button, textarea { font-family: inherit; }
   .filters { padding: 10px; }
   .chip { font-size: 11px; padding: 4px 9px; }
   .tbl th, .tbl td { padding: 8px 8px; font-size: 11px; }
+  .tbl th:first-child, .tbl td:first-child { min-width: 110px; max-width: 130px; white-space: normal; }
   .snap-bar select { min-width: 160px; font-size: 13px; }
 }
 </style>
