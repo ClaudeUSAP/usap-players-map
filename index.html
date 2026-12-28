@@ -2366,7 +2366,20 @@ const COMMIT_DATA = {
   "Morgane Trincadeiro": {date:"07/2026", rank:110, aug_prior:null, aug_start:null},
   "Alexandre Vapillon": {date:"09/2026", rank:77, aug_prior:null, aug_start:null},
   "Emiliano Mendoza-Malherbe": {date:"09/2026", rank:480, aug_prior:null, aug_start:null},
-  "Laetitia Vandeplas": {date:"09/2026", rank:null, aug_prior:null, aug_start:null}
+  "Laetitia Vandeplas": {date:"09/2026", rank:null, aug_prior:null, aug_start:null},
+  // <<<GEN:COMMIT — généré par scripts/generate-incoming.py, ne pas éditer à la main
+  "Agathe Sagansan": {date:"11/2026", rank:145, aug_prior:null, aug_start:null},
+  "Alexandre El Khomri": {date:"10/2026", rank:80, aug_prior:null, aug_start:null},
+  "Clément Colombero": {date:"11/2026", rank:197, aug_prior:null, aug_start:null},
+  "Elisa Vicherat": {date:"11/2026", rank:306, aug_prior:null, aug_start:null},
+  "Javier Perez-Tasso": {date:"12/2026", rank:null, aug_prior:null, aug_start:null},
+  "Jeanne Couvreur": {date:"11/2026", rank:289, aug_prior:null, aug_start:null},
+  "Leen Aubron": {date:"10/2026", rank:413, aug_prior:null, aug_start:null},
+  "Loris Marcon": {date:"10/2026", rank:798, aug_prior:null, aug_start:null},
+  "Martin Rizzon": {date:"10/2026", rank:553, aug_prior:null, aug_start:null},
+  "Mathias Dalamel de Bournet": {date:"11/2026", rank:266, aug_prior:null, aug_start:null},
+  "Paul Horsey": {date:"11/2026", rank:342, aug_prior:null, aug_start:null},
+  // >>>GEN:COMMIT
 };
 
 // ================== SCHOOLS DATA ==================
@@ -2511,6 +2524,20 @@ const SCHOOLS = {
   "Troy University":                  {state:"AL", div:"D1",   gov:"NCAA",  lat:31.80,  lng:-85.96},
   "Augusta University":               {state:"GA", div:"D1",   gov:"NCAA",  lat:33.47,  lng:-82.02},
   "Dodge City Community College":     {state:"KS", div:"JUCO", gov:"NJCAA", lat:37.77,  lng:-100.02},
+  // <<<GEN:SCHOOLS — généré par scripts/generate-incoming.py, ne pas éditer à la main
+  "Abilene Christian University": {state:"TX", div:"D1", gov:"NCAA", lat:32.4687, lng:-99.709},
+  "Aurora University": {state:"IL", div:"D3", gov:"NCAA", lat:41.7745, lng:-88.3466},
+  "Bellevue University": {state:"NE", div:"NAIA", gov:"NAIA", lat:41.15, lng:-95.92},
+  "College of Charleston (SC)": {state:"SC", div:"D1", gov:"NCAA", lat:32.78, lng:-79.94},
+  "East Texas A&M University": {state:"TX", div:"D1", gov:"NCAA", lat:33.2423, lng:-95.9077},
+  "Emmanuel University (Georgia)": {state:"GA", div:"D2", gov:"NCAA", lat:34.287, lng:-83.1435},
+  "New Mexico Junior College": {state:"NM", div:"JUCO", gov:"NJCAA", lat:32.731, lng:-103.156},
+  "Pellissippi State Community College": {state:"TN", div:"JUCO", gov:"NJCAA", lat:35.94772, lng:-84.16635},
+  "Santa Clara University": {state:"CA", div:"D1", gov:"NCAA", lat:37.3496, lng:-121.939},
+  "Texas A&M University - Victoria": {state:"TX", div:"NAIA", gov:"NAIA", lat:28.79, lng:-97},
+  "University of New Mexico": {state:"NM", div:"D1", gov:"NCAA", lat:35.0844, lng:-106.6198},
+  "Waldorf University": {state:"IA", div:"NAIA", gov:"NAIA", lat:43.2627, lng:-93.6372},
+  // >>>GEN:SCHOOLS
 };
 
 const STATE_CENTERS = {
@@ -3787,39 +3814,56 @@ const viaFonctionPhoto = (u) => {
   return i === -1 ? u : `${SP}/${u.slice(i + "/athlete-images/".length).split("?")[0]}`;
 };
 let INCOMING_PLAYERS = [
-
-
-  // Salomé Paumelle — démarre Fall 2027, rebasculée committed le 10/08/2026
-  {name:"Salomé Paumelle", sex:"Women", country:"France", iclass:"Fall 2027", university:"Texas A&M University-Texarkana", star:1, photo:`${SP}/4825bfb7-b5a6-4aab-9817-1dea8024bf6a/profile-1763941319385.jpg`},
-  // Sacha Molino — démarre Spring 2027, rebasculé committed le 10/08/2026
-  {name:"Sacha Molino", sex:"Men", country:"France", iclass:"Spring 2027", university:"MidAmerica Nazarene University", star:3, photo:`${SP}/6bb889fd-20f8-44a6-885f-8448163c0c54/profile-1763941442366.jpg`},
-  // Andreas Brun — démarre Spring 2027, rebasculé committed le 11/08/2026
-  {name:"Andreas Brun", sex:"Men", country:"France", iclass:"Spring 2027", university:"Central Baptist College", star:1, photo:`${SP}/2adb5782-360a-42d4-b5ec-38f0dfc9ef0a/profile-1766067907811.jpg`},
-
-  // ===== Fall 2027 =====
-  {name:"Paolo Fazzone", sex:"Men", country:"Switzerland", iclass:"Fall 2027", university:"University of Texas Rio Grande Valley", star:6, photo:`${SP}/bae23f67-7e85-4499-a36c-2446cea178bc/profile-1763942128511.jpg`},
-  {name:"Konstanty Luczak", sex:"Men", country:"Poland", iclass:"Fall 2027", university:"University of Colorado", star:6, photo:`${SP}/eccb334d-6125-4788-9ae4-f7b7c56d8603/profile-1764028617245.jpg`},
-  {name:"Celeste Bobo-Lloret", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of Houston", star:6, photo:`${SP}/6bda4d3c-ed7f-4b67-825d-cf6573345d4f/profile-1764030938072.jpg`},
-  {name:"Céleste Darloy", sex:"Women", country:"France", iclass:"Fall 2027", university:"Purdue University", star:5, photo:`${SP}/8afde579-f035-46b1-978d-48a27a2329b3/profile-1764030823624.jpg`},
-  {name:"Axelle Guillemard", sex:"Women", country:"France", iclass:"Fall 2027", university:"Oklahoma State University", star:6, photo:`${SP}/6e22ce44-c062-4e70-8fcf-f0fc0231e8eb/profile-1764037118072.jpg`},
-  {name:"Salomé Lumbaca", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of South Carolina", star:6, photo:`${SP}/ceb05c78-2cdc-47d9-974e-391fcb7c5625/profile-1763941371781.jpg`},
-  {name:"Iris Pollet", sex:"Women", country:"France", iclass:"Fall 2027", university:"Arkansas State University", star:4, photo:`${SP}/2fbb4824-d3b4-47ba-b094-693b3e1183c3/profile-1764204642950.jpg`},
-  {name:"Romane Tresnard", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of Louisiana Monroe", star:5, photo:`${SP}/53ec9326-76b6-43f0-b75a-3f7fd5132775/profile-1763941506673.jpg`},
-  {name:"Morgane Trincadeiro", sex:"Women", country:"France", iclass:"Fall 2027", university:"Barry University", star:4, photo:`${SP}/d052606a-e95e-432f-8409-9580c2b0f9a1/profile-1771337041461.jpg`},
-  // Engagés Sept 2026 — ajoutés 15/10/2026 depuis SCOUT (status committed)
-  {name:"Alexandre Vapillon", sex:"Men", country:"France", iclass:"Fall 2027", university:"Queens University of Charlotte", star:4, photo:`${SP}/6b7ebcd5-44f9-411b-a0b8-88b78b77897e/profile-1764037472629.jpg`},
-  {name:"Emiliano Mendoza-Malherbe", sex:"Men", country:"France", iclass:"Fall 2027", university:"Eckerd College", star:4, photo:`${SP}/fe91beab-c1ef-4a98-aa93-90b2f2356181/profile-1771620357275.jpg`},
-  {name:"Laetitia Vandeplas", sex:"Women", country:"Belgium", iclass:"Fall 2027", university:"Coastal Carolina University", star:6, photo:`${SP}/dfe37490-5c2b-40ad-9ef8-f39b90473289/profile-1764204729529.jpg`},
-  // Transferts (absents de la sync SCOUT des engagés) — ajoutés manuellement 05/08/2026
-  // +9 engagés — sync hebdo du 21/10/2026, valeurs recoupées une à une contre SCOUT (V73)
-  {name:"Juan Miró Asorey", sex:"Men", country:"Spain", iclass:"Fall 2027", university:"George Washington University", star:6, photo:`${SP}/4ca466e4-3d86-4eec-b7af-62b747bc1920/profile-1764029269550.jpg`},
+  // <<<GEN:INCOMING — généré par scripts/generate-incoming.py, ne pas éditer à la main
+  // Source : RPC list_map_committed (status='committed' uniquement) — 2026-12-28
+  // 46 engagés
   {name:"Samuel Aiach", sex:"Men", country:"France", iclass:"Fall 2027", university:"St. Mary's University Texas", star:5, photo:`${SP}/d9baf304-e160-42d3-8ce5-e53280037aee/profile-1777576169926.jpg`},
-  {name:"Martin Rizzon", sex:"Men", country:"France", iclass:"Fall 2027", university:"University of Mobile", star:2, photo:`${SP}/55a38d0b-aa5d-48fa-8c54-e0e2aabbf5fa/profile-1781979108428.jpg`},
+  {name:"Inès Archer", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of Houston", star:6},
+  {name:"Leen Aubron", sex:"Women", country:"France", iclass:"Fall 2027", university:"Dodge City Community College", star:1, photo:`${SP}/8c77f082-aef2-492a-ade6-b2eddca02688/profile-1788801417040.jpg`},
+  {name:"Celeste Bobo-Lloret", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of Houston", star:6, photo:`${SP}/6bda4d3c-ed7f-4b67-825d-cf6573345d4f/profile-1764030938072.jpg`},
+  {name:"Clément Colombero", sex:"Men", country:"France", iclass:"Fall 2027", university:"New Mexico Junior College", star:3, photo:`${SP}/bb13d299-8477-4a63-a359-9d6b22ee14df/profile-1792428129163.jpg`},
+  {name:"Jeanne Couvreur", sex:"Women", country:"France", iclass:"Fall 2027", university:"Texas Wesleyan University", star:3, photo:`${SP}/13ddb6da-18a5-439a-8f55-c6e0a0fd3f55/profile-1764029382663.jpg`},
+  {name:"Mathias Dalamel de Bournet", sex:"Men", country:"France", iclass:"Fall 2027", university:"University of Mobile", star:3, photo:`${SP}/d33a44e3-829d-4c61-9a1a-82dd13c92732/profile-1764204949988.jpg`},
+  {name:"Céleste Darloy", sex:"Women", country:"France", iclass:"Fall 2027", university:"Purdue University", star:6, photo:`${SP}/8afde579-f035-46b1-978d-48a27a2329b3/profile-1764030823624.jpg`},
+  {name:"Edmond Donzel", sex:"Men", country:"France", iclass:"Fall 2027", university:"Hutchinson Community College", star:5, photo:`${SP}/791ffa8a-75ed-4767-967c-6be72e2d3d18/profile-1781982034037.jpg`},
+  {name:"Emma Ear", sex:"Women", country:"France", iclass:"Fall 2027", university:"East Texas A&M University", star:4},
+  {name:"Paolo Fazzone", sex:"Men", country:"Switzerland", iclass:"Fall 2027", university:"University of Texas Rio Grande Valley", star:6, photo:`${SP}/bae23f67-7e85-4499-a36c-2446cea178bc/profile-1763942128511.jpg`},
+  {name:"Noha Ghadi", sex:"Women", country:"Morocco", iclass:"Fall 2027", university:"Augusta University", star:5, photo:`${SP}/02792c80-1247-49b8-8fe6-f49d0743632d/profile-1777390434606.jpg`},
+  {name:"Alicia Grandjean", sex:"Women", country:"France", iclass:"Fall 2027", university:"Emmanuel University (Georgia)", star:3, photo:`${SP}/8dd3e981-88c5-425c-b160-b6b389534039/profile-1788482283264.jpg`},
+  {name:"Axelle Guillemard", sex:"Women", country:"France", iclass:"Fall 2027", university:"Oklahoma State University", star:6, photo:`${SP}/6e22ce44-c062-4e70-8fcf-f0fc0231e8eb/profile-1764037118072.jpg`},
+  {name:"Paul Horsey", sex:"Men", country:"France", iclass:"Fall 2027", university:"Aurora University", star:3, photo:`${SP}/735a03bd-bac5-41ce-9ecf-0316adee1b0b/profile-1781983448870.jpg`},
+  {name:"Océane Jorat", sex:"Women", country:"France", iclass:"Fall 2027", university:"Erskine College", star:3, photo:`${SP}/f6be392d-1dd8-4d96-8647-ac67fe0aead1/profile-1763942539893.jpg`},
+  {name:"Florence Laforgue", sex:"Women", country:"France", iclass:"Fall 2027", university:"Abilene Christian University", star:6, photo:`${SP}/952c8499-4e67-4290-b9d6-87880de3f3dd/profile-1764029555802.jpg`},
+  {name:"Konstanty Luczak", sex:"Men", country:"Poland", iclass:"Fall 2027", university:"University of Colorado", star:6, photo:`${SP}/eccb334d-6125-4788-9ae4-f7b7c56d8603/profile-1764028617245.jpg`},
+  {name:"Salomé Lumbaca", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of South Carolina", star:6, photo:`${SP}/ceb05c78-2cdc-47d9-974e-391fcb7c5625/profile-1763941371781.jpg`},
+  {name:"Loris Marcon", sex:"Men", country:"France", iclass:"Fall 2027", university:"Waldorf University", star:1, photo:`${SP}/8d833146-5c4b-41b8-b146-992430e0762f/profile-1781015529884.jpg`},
+  {name:"Emiliano Mendoza-Malherbe", sex:"Men", country:"France", iclass:"Fall 2027", university:"Eckerd College", star:4, photo:`${SP}/fe91beab-c1ef-4a98-aa93-90b2f2356181/profile-1771620357275.jpg`},
+  {name:"Juan Miró Asorey", sex:"Men", country:"Spain", iclass:"Fall 2027", university:"George Washington University", star:6, photo:`${SP}/4ca466e4-3d86-4eec-b7af-62b747bc1920/profile-1764029269550.jpg`},
   {name:"Teodora Nikolovski", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of South Florida", star:5, photo:`${SP}/d76a6c78-9f82-4248-ad6d-9b33817ca488/profile-1776286670727.jpg`},
   {name:"Sasha Ochoantesana", sex:"Women", country:"France", iclass:"Fall 2027", university:"Murray State College", star:2, photo:`${SP}/125b3e4e-eb7e-4d4a-ac2e-16e172540963/profile-1781984108933.jpg`},
+  {name:"Iris Pollet", sex:"Women", country:"France", iclass:"Fall 2027", university:"Arkansas State University", star:4, photo:`${SP}/2fbb4824-d3b4-47ba-b094-693b3e1183c3/profile-1764204642950.jpg`},
+  {name:"Valentin Pommier", sex:"Men", country:"France", iclass:"Fall 2027", university:"Texas Wesleyan University", star:4, photo:`${SP}/6fa58d12-2f5a-44cf-9773-c5c3dcf6a19f/profile-1764788083750.jpg`},
+  {name:"Timothée Restout", sex:"Men", country:"France", iclass:"Fall 2027", university:"Friends University", star:3, photo:`${SP}/c9077146-e3a1-456e-b355-c1ab2b8c9a2a/profile-1763940024627.jpg`},
+  {name:"Martin Rizzon", sex:"Men", country:"France", iclass:"Fall 2027", university:"University of Mobile", star:2, photo:`${SP}/55a38d0b-aa5d-48fa-8c54-e0e2aabbf5fa/profile-1781979108428.jpg`},
   {name:"Clara Ryjacek", sex:"Women", country:"France", iclass:"Fall 2027", university:"Troy University", star:4, photo:`${SP}/bb65bc0a-e64e-450d-b67a-2c75b1082beb/profile-1788355778744.jpg`},
-  {name:"Noha Ghadi", sex:"Women", country:"Morocco", iclass:"Fall 2027", university:"Augusta University", star:4, photo:`${SP}/02792c80-1247-49b8-8fe6-f49d0743632d/profile-1777390434606.jpg`},
-  {name:"Leen Aubron", sex:"Women", country:"France", iclass:"Fall 2027", university:"Dodge City Community College", star:1, photo:`${SP}/8c77f082-aef2-492a-ade6-b2eddca02688/profile-1788801417040.jpg`},
+  {name:"Agathe Sagansan", sex:"Women", country:"France", iclass:"Fall 2027", university:"Weatherford College", star:3, photo:`${SP}/b4d21319-b1dd-4670-8bff-ebcc21a820e2/profile-1771518543718.jpg`},
+  {name:"Eleonore Sellami", sex:"Women", country:"France", iclass:"Fall 2027", university:"Erskine College", star:3, photo:`${SP}/4b2cc0d3-7387-45c3-9f22-3c45d7243cea/profile-1764029706963.jpg`},
+  {name:"Alexandre Templéreau", sex:"Men", country:"France", iclass:"Fall 2027", university:"East Texas A&M University", star:6},
+  {name:"Romane Tresnard", sex:"Women", country:"France", iclass:"Fall 2027", university:"University of Louisiana Monroe", star:5, photo:`${SP}/53ec9326-76b6-43f0-b75a-3f7fd5132775/profile-1763941506673.jpg`},
+  {name:"Morgane Trincadeiro", sex:"Women", country:"France", iclass:"Fall 2027", university:"Barry University", star:4, photo:`${SP}/d052606a-e95e-432f-8409-9580c2b0f9a1/profile-1771337041461.jpg`},
+  {name:"Laetitia Vandeplas", sex:"Women", country:"Belgium", iclass:"Fall 2027", university:"Coastal Carolina University", star:6, photo:`${SP}/dfe37490-5c2b-40ad-9ef8-f39b90473289/profile-1764204729529.jpg`},
+  {name:"Alexandre Vapillon", sex:"Men", country:"France", iclass:"Fall 2027", university:"Queens University of Charlotte", star:4, photo:`${SP}/6b7ebcd5-44f9-411b-a0b8-88b78b77897e/profile-1764037472629.jpg`},
+  {name:"Elisa Vicherat", sex:"Women", country:"France", iclass:"Fall 2027", university:"Bellevue University", star:2, photo:`${SP}/7770f163-6b70-4db6-9cd4-d43895d9ad9d/profile-1764797286116.jpg`},
+  {name:"Nicolas Viroleau", sex:"Men", country:"France", iclass:"Fall 2027", university:"East Texas A&M University", star:5, photo:`${SP}/242baa3b-8948-44f4-a7d7-cfaff91e9be3/profile-1763942698945.jpg`},
+  {name:"Léonie Bernard", sex:"Women", country:"France", iclass:"Fall 2028", university:"University of South Alabama", star:5, photo:`${SP}/77d67356-59c6-40cd-a497-32de869d1b2c/profile-1786043947942.jpg`},
+  {name:"Alexandre El Khomri", sex:"Men", country:"France", iclass:"Fall 2028", university:"College of Charleston (SC)", star:7, photo:`${SP}/7255abbc-2f25-4602-a3be-2c291d8e7699/profile-1780515154097.jpg`},
+  {name:"Violette Gérard", sex:"Women", country:"Belgium", iclass:"Fall 2028", university:"Troy University", star:5, photo:`${SP}/42498f81-8b21-4f24-bee2-63817a396631/profile-1786720159142.jpg`},
+  {name:"Louis Le Sager", sex:"Men", country:"France", iclass:"Fall 2028", university:"University of New Mexico", star:6, photo:`${SP}/2049de35-90bc-4576-b774-81252115cbd9/profile-1776289289399.jpg`},
+  {name:"Javier Perez-Tasso", sex:"Men", country:"Spain", iclass:"Fall 2028", university:"Santa Clara University", star:6, photo:`${SP}/7338799a-553d-4de8-ae8a-a6b8e3328967/profile-1784844119107.jpg`},
+  {name:"Andreas Brun", sex:"Men", country:"France", iclass:"Spring 2027", university:"Central Baptist College", star:1, photo:`${SP}/2adb5782-360a-42d4-b5ec-38f0dfc9ef0a/profile-1766067907811.jpg`},
+  {name:"Sacha Molino", sex:"Men", country:"France", iclass:"Spring 2027", university:"Texas A&M University - Victoria", star:3, photo:`${SP}/6bb889fd-20f8-44a6-885f-8448163c0c54/profile-1763941442366.jpg`},
+  {name:"Charles Payan-Guillaume", sex:"Men", country:"France", iclass:"Spring 2027", university:"Pellissippi State Community College", star:2, photo:`${SP}/577858da-5830-4c65-a079-105c45249b11/profile-1788901129797.jpg`},
+  // >>>GEN:INCOMING
 ];
 
 let incomingFilters = { iclass:[], igender:[], idivision:[], search:"", club:[], academy:[] };
