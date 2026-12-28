@@ -100,14 +100,14 @@ def norm_state(raw):
 
 
 def iclass_of(row):
-    """`Spring YYYY` -> `Fall YYYY-1` : un démarrage en janvier est groupé avec la
-    rentrée précédente. Reprise à l'identique de l'ancien loadLiveCommitted, pour
-    que le statique affiche exactement ce que le live affichait."""
-    season = (row.get("signing_season") or "").strip()
-    m = re.fullmatch(r"Spring (\d{4})", season)
-    if m:
-        return f"Fall {int(m.group(1)) - 1}"
-    return season
+    """La saison de signature telle quelle, `Spring AAAA` compris.
+
+    Corrigé le 28/12/2026 : la version précédente transformait `Spring AAAA` en
+    `Fall AAAA-1` (reprise de l'ancien loadLiveCommitted). Depuis le 18/12/2026
+    (053da3e), la map gère elle-même les arrivées Spring (active dès janvier) et
+    a une puce de filtre « Spring 2027 » : la conversion avançait l'arrivée à août
+    et vidait ce filtre (Andreas Brun, Sacha Molino)."""
+    return (row.get("signing_season") or "").strip()
 
 
 def photo_of(row):
